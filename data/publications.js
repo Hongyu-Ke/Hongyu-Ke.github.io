@@ -11,7 +11,8 @@ SITE.research = {
     + 'I develop architectures for multi-view 3D perception, bird\'s-eye-view (BEV) representation learning, and temporal fusion, '
     + 'for example bringing linear-complexity state space models to BEV perception (MamBEV) and general visual recognition (Deformba), '
     + 'and designing compact temporal fusion for multi-view 3D perception on edge devices (TinyBEV). '
-    + 'I am also interested in making large models efficient to adapt and deploy, from federated fine-tuning of large language models '
+    + 'I am also interested in making large models efficient to adapt and deploy, from head-wise parameter-efficient fine-tuning (HyRA) '
+    + 'and federated fine-tuning of large language models '
     + 'to on-device inference profiling (LM-Meter) and carbon-aware edge intelligence (CarbonCP). '
     + 'Looking ahead, my interests extend to autonomous driving foundation models and vision-language-action models.',
 };
@@ -45,6 +46,23 @@ SITE.topics = [
  *   selected     true = 显示在首页 Selected Publications，并在 Research 页高亮为代表作
  */
 SITE.publications = [
+  {
+    title: 'HyRA: Head-wise Reflective Adaptation via Input-Dependent Householder Transformations',
+    url: 'https://openreview.net/pdf?id=3qGkXbEMLS',
+    authors: ['Hongyu Ke', 'Tingqi Wang', 'Zhipeng Cai', 'Haoxin Wang'],
+    venue: 'International Conference on Learning Representations (ICLR)',
+    year: 2027,
+    badge: 'ICLR',
+    description: 'A parameter-efficient fine-tuning method that inserts a head-wise, input-dependent Householder transformation into LoRA\'s shared latent space, '
+      + 'letting each attention head adapt on its own without raising the LoRA rank; validated on LLMs (Llama, Qwen) and ViTs.',
+    // 轮播：论文图 1、图 3、图 2、图 6
+    cover: [
+      'assets/images/publications/hyra-1.jpg',
+    ],
+    // 论文公开后补上 url 和 links（Paper / OpenReview / Code）
+    topics: ['large-language-models', 'efficient-ai'],
+    selected: true,
+  },
   {
     title: 'Deformba: Vision State Space Model with Adaptive State Fusion',
     url: 'https://arxiv.org/abs/2605.21308',
