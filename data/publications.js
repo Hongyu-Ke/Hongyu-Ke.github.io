@@ -55,11 +55,10 @@ SITE.publications = [
     badge: 'ICLR',
     description: 'A parameter-efficient fine-tuning method that inserts a head-wise, input-dependent Householder transformation into LoRA\'s shared latent space, '
       + 'letting each attention head adapt on its own without raising the LoRA rank; validated on LLMs (Llama, Qwen) and ViTs.',
-    // 轮播：论文图 1、图 3、图 2、图 6
+    // 论文图 1(b)
     cover: [
-      'assets/images/publications/hyra-1.jpg',
+      'assets/images/publications/hyra-1.png',
     ],
-    // 论文公开后补上 url 和 links（Paper / OpenReview / Code）
     topics: ['large-language-models', 'efficient-ai'],
     selected: true,
   },
