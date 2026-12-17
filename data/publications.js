@@ -48,7 +48,7 @@ SITE.topics = [
 SITE.publications = [
   {
     title: 'HyRA: Head-wise Reflective Adaptation via Input-Dependent Householder Transformations',
-    url: 'https://openreview.net/pdf?id=3qGkXbEMLS',
+    url: 'https://openreview.net/forum?id=3qGkXbEMLS&referrer=%5Bthe%20profile%20of%20Hongyu%20Ke%5D(%2Fprofile%3Fid%3D~Hongyu_Ke1)',
     authors: ['Hongyu Ke', 'Tingqi Wang', 'Zhipeng Cai', 'Haoxin Wang'],
     venue: 'International Conference on Learning Representations (ICLR)',
     year: 2027,
